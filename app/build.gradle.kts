@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "app.opentv"
+    namespace = "app.ShaSha Pro"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "app.opentv"
+        applicationId = "app.ShaSha Pro"
         minSdk = 23
         targetSdk = 35
         versionCode = 23
