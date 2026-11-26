@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "app.ShaSha Pro"
+    namespace = "com.ShaShaPro.app"
     compileSdk = 35
 
     defaultConfig {
